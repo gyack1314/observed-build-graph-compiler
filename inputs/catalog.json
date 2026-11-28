@@ -1,0 +1,23 @@
+{
+  "stations": {
+    "north": {
+      "files": [
+        "boards/n-1.txt"
+      ],
+      "artefacts": [
+        "station::package"
+      ]
+    },
+    "south": {
+      "files": [
+        "boards/s-1.txt"
+      ],
+      "artefacts": []
+    }
+  },
+  "operations": {
+    "parse": "读站点和选材字段",
+    "select": "按当前站点得到名单",
+    "collect": "将选定文本保持声明次序组合"
+  }
+}

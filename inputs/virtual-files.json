@@ -1,0 +1,78 @@
+{
+  "initial": {
+    "common/readme.txt": "serial handbook",
+    "boards/n-1.txt": "north alpha",
+    "boards/s-1.txt": "south beta",
+    "boards/unused.txt": "unused"
+  },
+  "jobs": [
+    [
+      1,
+      "start",
+      "north",
+      "N1"
+    ],
+    [
+      1,
+      "start",
+      "north",
+      "N0"
+    ],
+    [
+      2,
+      "index",
+      "N1"
+    ],
+    [
+      3,
+      "start",
+      "south",
+      "S1"
+    ],
+    [
+      4,
+      "write",
+      "boards/unused.txt",
+      "notes only"
+    ],
+    [
+      5,
+      "read_absent",
+      "N1",
+      "overrides/north"
+    ],
+    [
+      6,
+      "write",
+      "overrides/north",
+      "north override"
+    ],
+    [
+      7,
+      "finish",
+      "S1"
+    ],
+    [
+      8,
+      "finish",
+      "N1"
+    ],
+    [
+      9,
+      "start",
+      "north",
+      "N2"
+    ],
+    [
+      10,
+      "write",
+      "boards/n-1.txt",
+      "north reissue"
+    ],
+    [
+      11,
+      "finish",
+      "N2"
+    ]
+  ]
+}
