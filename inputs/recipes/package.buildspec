@@ -2,7 +2,7 @@ scope station
 artifact index = parse(logical vendor_table)
 artifact selected = select(index by config.site)
 artifact package = collect(selected.files, read("common/readme.txt"))
-  when exists("overrides/" + config.site) include read(override)
+  when exists("overrides/" + config.site) include read("overrides/" + config.site)
 publish station::package
 scope backup
 artifact package = collect(["common/readme.txt"])
