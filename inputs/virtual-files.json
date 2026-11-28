@@ -7,16 +7,38 @@
   },
   "jobs": [
     [
-      1,
+      0,
       "start",
       "north",
-      "N1"
+      "N0"
+    ],
+    [
+      0,
+      "index",
+      "N0"
+    ],
+    [
+      0,
+      "read_absent",
+      "N0",
+      "overrides/north"
+    ],
+    [
+      0,
+      "finish",
+      "N0"
+    ],
+    [
+      0,
+      "file_baseline",
+      "N0",
+      "boards/n-1.txt"
     ],
     [
       1,
       "start",
       "north",
-      "N0"
+      "N1"
     ],
     [
       2,
@@ -73,6 +95,17 @@
       11,
       "finish",
       "N2"
+    ],
+    [
+      12,
+      "start",
+      "north",
+      "N3"
+    ],
+    [
+      13,
+      "finish",
+      "N3"
     ]
   ]
 }
